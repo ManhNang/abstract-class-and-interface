@@ -1,0 +1,3 @@
+Việc lựa chọn tách biệt dựa trên bản chất mối quan hệ:
+Abstract Class (HardwareDevice): Dùng để chia sẻ trạng thái chung (id, voltage, temperature) cho các thực thể vật lý ("is-a"). Nó kế thừa các đặc tính cốt lõi của thiết bị.
+Interface (CloudConnectable): Dùng để định nghĩa hợp đồng hành vi ("can-do"). Dịch vụ phần mềm không phải là thiết bị nên không thể kế thừa HardwareDevice, nhưng vẫn cần kết nối mạng. Interface cho phép gán năng lực này cho cả thiết bị và dịch vụ mà không ép buộc thừa kế các thuộc tính vật lý không liên quan, loại bỏ các giá trị rác (-1) và hàm rỗng.
